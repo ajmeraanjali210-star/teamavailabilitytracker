@@ -1,0 +1,39 @@
+body{
+
+    background:#f4f4f4;
+}
+
+.member-card{
+
+    border-radius:15px;
+
+    padding:20px;
+
+    margin-bottom:20px;
+
+    transition:0.3s;
+}
+
+.member-card:hover{
+
+    transform:scale(1.05);
+}
+
+.available{
+
+    color:green;
+
+    font-weight:bold;
+}
+
+.not-available{
+
+    color:red;
+
+    font-weight:bold;
+}
+
+h1{
+
+    color:#4a4a4a;
+}
